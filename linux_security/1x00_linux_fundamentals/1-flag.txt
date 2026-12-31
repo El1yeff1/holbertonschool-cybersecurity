@@ -1,3 +1,1 @@
-/var/log/journal/25ef97d96aba485181938200f987a27b/system@000663dcd8319729-a646d5ffae92bdd0.journal~
-/var/log/journal/25ef97d96aba485181938200f987a27b/user-1000.journal
-/var/log/journal/25ef97d96aba485181938200f987a27b/system.journal
+e24b34b1f11aa61227fd95e82971eefe
